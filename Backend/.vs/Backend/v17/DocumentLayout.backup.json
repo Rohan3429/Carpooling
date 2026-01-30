@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\working\\Antygravity\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|c:\\working\\antygravity\\backend\\backend\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|solutionrelative:backend\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|c:\\working\\antygravity\\backend\\backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|c:\\working\\antygravity\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|c:\\working\\antygravity\\backend\\backend\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55379AE7-BD67-418A-B573-4283B02B253E}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RideService.cs",
+              "DocumentMoniker": "C:\\working\\Antygravity\\Backend\\Backend\\Services\\RideService.cs",
+              "RelativeDocumentMoniker": "Backend\\Services\\RideService.cs",
+              "ToolTip": "C:\\working\\Antygravity\\Backend\\Backend\\Services\\RideService.cs",
+              "RelativeToolTip": "Backend\\Services\\RideService.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAkwHAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T06:27:04.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\working\\Antygravity\\Backend\\Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Backend\\Program.cs",
+              "ToolTip": "C:\\working\\Antygravity\\Backend\\Backend\\Program.cs",
+              "RelativeToolTip": "Backend\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T04:15:39.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\working\\Antygravity\\Backend\\Backend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\working\\Antygravity\\Backend\\Backend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwG4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T04:01:04.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "C:\\working\\Antygravity\\Backend\\Backend\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\HealthController.cs",
+              "ToolTip": "C:\\working\\Antygravity\\Backend\\Backend\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T04:01:02.483Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
